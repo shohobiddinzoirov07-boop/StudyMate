@@ -1,0 +1,100 @@
+GEMINI UCHUN 3 TA PROMPT
+
+Bu promptlarni mavjud Gemini oddiy chatiga yozing. API kaliti yoki
+boshqa pullik xizmat kerak emas. Qavs ichidagi joylarni o‘zingiz to‘ldiring.
+
+============================================================
+1. O‘QUV MATNIDAN TEST MA’LUMOTI TAYYORLASH
+============================================================
+
+Men 14 yoshli o‘quvchiman. StudyMate nomli o‘quv test ilovasini yaratyapman.
+Quyida ustozim tekshirgan qisqa dars matnini beraman. Faqat shu matnga
+tayangan holda o‘zbek lotin yozuvida bitta mavzu uchun JSON obyekt yarat.
+Ma’lumot yetarli bo‘lmasa, taxmin qilish o‘rniga mendan aniqlik so‘ra.
+
+Obyekt kalitlari aynan quyidagicha bo‘lsin:
+id: takrorlanmaydigan qisqa lotincha nom;
+title: mavzu nomi;
+summary: 3–5 sodda gapdan iborat tushuntirish;
+example: bitta qisqa ishlangan misol;
+questions: aynan 5 ta savol.
+
+Har bir savol kalitlari:
+id: takrorlanmaydigan nom;
+question: savol matni;
+options: aynan 4 ta, bir-biridan farqli matnli variant;
+correctIndex: 0, 1, 2 yoki 3;
+explanation: to‘g‘ri javobning qisqa izohi.
+
+Har savolda faqat bitta to‘g‘ri variant bo‘lsin. Savollar bir-birini
+takrorlamasin. To‘g‘ri variantlar turli o‘rinlarda kelsin. Savol va
+variantlarning mazmunini tekshir. correctIndex 0 dan sanalishini unutma.
+Javobda faqat valid JSON obyektini ber: Markdown kodi panjarasi,
+qo‘shimcha matn, sharh yoki ortiqcha vergul bo‘lmasin.
+Bu JSON ustoz tekshiruvidan keyin ilovaga qo‘shiladi.
+
+Mavzu: [MAVZU NOMI]
+Ustoz tekshirgan matn:
+[QISQA DARS MATNI]
+
+============================================================
+2. ILOVANI KICHIK QADAMLAR BILAN YARATISH
+============================================================
+
+Men 14 yoshli o‘quvchiman. HTML, CSS va JavaScript asoslarini bilaman.
+StudyMate nomli bir sahifali test ilovasini bosqichma-bosqich yaratishda
+yordam ber. Men har bir qism qanday ishlashini tushunishim kerak.
+
+Faqat oddiy HTML, CSS va JavaScript ishlat. API, backend, npm paketi,
+CDN, tashqi kutubxona yoki pullik xizmat qo‘shma. Fayllar:
+index.html, style.css, data.js, app.js.
+
+data.js da const TOPICS = [...] bor. Har mavzuda id, title, summary,
+example, questions mavjud. Har savolda id, question, options (4 variant),
+correctIndex (0–3), explanation bor. data.js app.js dan oldin oddiy
+script sifatida ulanadi; ma’lumot uchun fetch ishlatma.
+
+Ilova maqsadi: 3 mavzudan birini tanlash, tushuntirishni o‘qish, 5 ta
+savolga bittadan variant belgilash, JavaScript bilan natijani hisoblash,
+yakunda to‘g‘ri javob va izohlarni ko‘rsatish, qayta boshlash va oxirgi
+5 natijani localStorage’da saqlash. Hamma savol javoblanmaguncha natijani
+chiqarma. Natijagacha to‘g‘ri javobni ekranda ko‘rsatma. Bitta urinish
+tarixga faqat bir marta yozilsin. Telefon ekrani 360 px bo‘lsa ham ishlasin.
+Foydalanuvchi matnlarini ekranga textContent orqali joylashtir.
+
+Hozir butun loyihani birdan yozma. Avval 6 ta kichik bosqichdan iborat
+reja ber va faqat birinchi bosqichni bajar. Har bosqichda:
+1) qaysi faylga nima qo‘shishni ayt;
+2) kodni kichik bo‘laklarda ber;
+3) yangi tushunchalarni sodda tilda izohla;
+4) men tekshiradigan bitta ishni ayt;
+5) natijamni kut, keyingi bosqichga shundan so‘ng o‘t.
+
+Mana hozirgi fayllarim yoki topshiriq talablarim:
+[MAVJUD KOD YOKI TZ]
+
+============================================================
+3. XATONI TUSHUNIB TUZATISH
+============================================================
+
+Men 14 yoshli o‘quvchiman va StudyMate test ilovasida xatoga uchradim.
+Menga xatoning sababini tushunishda yordam ber. Butun loyihani qayta
+yozma. Avval muammo sababini sodda tilda tushuntir, keyin eng kichik
+tuzatishni ko‘rsat. Qaysi faylda qaysi qism o‘zgarishini aniq ayt.
+Yetarli ma’lumot bo‘lmasa, mendan kerakli kod bo‘lagini so‘ra.
+
+API, tashqi kutubxona, CDN yoki pullik xizmat qo‘shma. Tuzatishdan keyin
+qanday tekshirishimni bitta aniq misol bilan ko‘rsat. Men tuzatishni
+ustozga qanday tushuntirishim mumkinligini 2 sodda gap bilan yoz.
+
+Men kutgan natija:
+[MASALAN: 3 TA TO‘G‘RI JAVOB UCHUN 60% CHIQISHI KERAK]
+
+Amalda bo‘layotgan holat:
+[NIMA CHIQYAPTI?]
+
+Brauzer konsolidagi xato matni:
+[XATO BO‘LSA, AYNAN MATNINI KO‘CHIRING]
+
+Muammoga tegishli kod:
+[KODNI JOYLASHTIRING]

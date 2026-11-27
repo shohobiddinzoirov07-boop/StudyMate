@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyMate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">✦</span> StudyMate</div>
+    <nav class="nav" aria-label="Asosiy menyu">
+      <button id="nav-home" type="button">Bosh sahifa</button>
+      <button id="nav-results" type="button">Natijalar</button>
+    </nav>
+  </header>
+
+  <main id="view-home" class="container">
+    <section class="hero">
+      <div>
+        <h1>Bugun nimani takrorlaymiz?</h1>
+        <p>Mavzuni tanlang, qisqa izohni o‘qing va testni boshlang.</p>
+      </div>
+      <div class="stats"><div><strong id="stat-topics"></strong> mavzu</div><div><strong>5</strong> savol / test</div></div>
+    </section>
+    <section id="topic-grid" class="topic-grid" aria-label="Mavzular"></section>
+    <div class="home-bottom">
+      <article class="card lesson">
+        <div class="section-top"><span class="tag">Qisqacha izoh</span><span id="lesson-subject" class="tiny"></span></div>
+        <h2 id="lesson-title" tabindex="-1"></h2>
+        <p id="lesson-summary"></p>
+        <div class="example"><p id="lesson-example"></p></div>
+        <button id="start-btn" class="primary" type="button">Testni boshlash →</button>
+      </article>
+      <aside class="card history">
+        <h2>Oxirgi natijalar</h2>
+        <p>Eng so‘nggi 5 ta mashq shu brauzerda saqlanadi.</p>
+        <div id="history-list"></div>
+      </aside>
+    </div>
+  </main>
+
+  <main id="view-quiz" class="quiz-container" hidden>
+    <div class="breadcrumb">
+      <button id="quiz-back" class="secondary" type="button">← Bosh sahifa</button>
+      <strong id="quiz-topic-title"></strong>
+    </div>
+    <header class="quiz-heading">
+      <div><p class="eyebrow" id="quiz-subject"></p><h1 id="quiz-title"></h1></div>
+      <p class="current" id="quiz-counter"></p>
+    </header>
+    <div id="quiz-progress" class="progress" aria-hidden="true"></div>
+    <section class="card question-card">
+      <p class="question-meta" id="question-meta" hidden></p>
+      <h2 id="question-text" tabindex="-1"></h2>
+      <div id="options" class="options" role="group" aria-labelledby="question-text"></div>
+      <div class="quiz-footer">
+        <p id="quiz-footer-text"></p>
+        <button id="next-btn" class="primary" type="button" disabled>Keyingi savol</button>
+      </div>
+    </section>
+    <p class="quiet-note">To‘g‘ri javoblar test oxirida ko‘rsatiladi.</p>
+  </main>
+
+  <main id="view-result" class="result-container" hidden>
+    <header class="result-top">
+      <h1 tabindex="-1">Natijangiz tayyor</h1>
+      <span class="tag" id="result-tag"></span>
+    </header>
+    <div class="result-layout">
+      <aside class="card result-summary">
+        <div class="score-circle">
+          <svg viewBox="0 0 158 158" aria-hidden="true">
+            <circle cx="79" cy="79" r="68" fill="none" stroke="#e9f0f5" stroke-width="11"/>
+            <circle id="score-arc" cx="79" cy="79" r="68" fill="none" stroke="#1a93a0" stroke-width="11" transform="rotate(-90 79 79)"/>
+          </svg>
+          <div id="score-value" class="score"></div>
+        </div>
+        <h2 id="score-correct"></h2>
+        <p id="history-warning" hidden>Bu brauzerda natijani saqlab bo‘lmadi.</p>
+        <div class="result-counts">
+          <div class="count-pill"><strong id="count-right"></strong><span>To‘g‘ri javob</span></div>
+          <div class="count-pill wrong"><strong id="count-wrong"></strong><span>Xato javob</span></div>
+        </div>
+        <button id="retry-btn" class="primary" type="button">↻ Yana ishlash</button>
+        <button id="home-btn" class="secondary" type="button">← Bosh sahifa</button>
+      </aside>
+      <section aria-labelledby="review-title">
+        <div class="review-header"><h2 id="review-title">Javoblar tahlili</h2><p id="review-count"></p></div>
+        <div id="review-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <main id="view-results" class="quiz-container" hidden>
+    <h1>Oxirgi natijalar</h1>
+    <div id="results-full-list" class="card history"></div>
+    <button id="results-home-btn" class="secondary history-back" type="button">← Bosh sahifa</button>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
